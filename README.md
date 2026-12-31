@@ -30,4 +30,4 @@ Open two Stacks side by side. See the model change from Chat to Pocket and the r
 - [**Release notes**](https://github.com/OpenLatentLab/latent/blob/main/CHANGELOG.md) track changes to the workspace and desktop apps.
 - [**Private security reports**](https://github.com/OpenLatentLab/latent/security/advisories/new) go directly to the maintainers. For a Lens issue, use the [Stacks report form](https://github.com/OpenLatentLab/stacks/security/advisories/new).
 
-[openlatent.net](https://openlatent.net/)　·　[@openlatent](https://x.com/openlatent)
+[openlatent.net](https://openlatent.net/)　·　[Hugging Face](https://huggingface.co/OpenLatentLab)　·　[@openlatent](https://x.com/openlatent)
