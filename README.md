@@ -6,6 +6,15 @@ Choose an open-weight model, give it tools and build an agent that works the way
 
 [**Open LATΞNT**](https://openlatent.net/app/)　·　[Install on Mac](https://github.com/OpenLatentLab/latent/blob/main/DESKTOP.md#mac)　·　[Install on Windows](https://github.com/OpenLatentLab/latent/blob/main/DESKTOP.md#windows)　·　[Releases](https://github.com/OpenLatentLab/latent/releases)　·　[Docs](https://openlatent.net/app/#docs)
 
+## LATΞNT LABS editions
+
+[Hugging Face](https://huggingface.co/OpenLatentLab) hosts the public files, recipes, original credits, checksums and licenses.
+
+- **Text**　[Pocket](https://huggingface.co/OpenLatentLab/LATENT-Pocket)　·　[Chat](https://huggingface.co/OpenLatentLab/LATENT-Chat)　·　[Think](https://huggingface.co/OpenLatentLab/LATENT-Think)　·　[Roam](https://huggingface.co/OpenLatentLab/LATENT-Roam)
+- **Images**　[Glass](https://huggingface.co/OpenLatentLab/LATENT-Glass)　·　[Dusk](https://huggingface.co/OpenLatentLab/LATENT-Dusk)
+
+Try [the same two images](https://github.com/OpenLatentLab/latent/blob/main/DEVICES.md) on your computer, or [plan a coin launch](https://github.com/OpenLatentLab/latent#plan-a-coin-launch) with Roam and Think.
+
 ## Take a Stack for a spin
 
 A Stack brings a model, its tools and its settings together in one small file. Select a picture to open the setup in LATΞNT, or inspect the JSON on GitHub.
