@@ -6,6 +6,12 @@ Choose an open-weight model, give it tools and build an agent that works the way
 
 [**Open LATΞNT**](https://openlatent.net/app/)　·　[Install on Mac](https://github.com/OpenLatentLab/latent/blob/main/DESKTOP.md#mac)　·　[Install on Windows](https://github.com/OpenLatentLab/latent/blob/main/DESKTOP.md#windows)　·　[Downloads](https://openlatent.net/app/#downloads)　·　[Docs](https://openlatent.net/app/#docs)
 
+**LATΞNT · Solana contract address (CA)**
+
+```text
+6ckjdmhro4RmJSEip2e6owcUdjDnMm3nQD87yTjLTNT
+```
+
 ## LATΞNT LABS editions
 
 [Hugging Face](https://huggingface.co/OpenLatentLab) hosts the public files, recipes, original credits, checksums and licenses.
