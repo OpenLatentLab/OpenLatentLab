@@ -4,7 +4,7 @@
 
 Choose an open-weight model, give it tools and build an agent that works the way you do. Switch off network access in **Blackout Mode** and keep chatting with a model you’ve saved.
 
-[**Open LATΞNT**](https://openlatent.net/app/)　·　[Install on Mac](https://github.com/OpenLatentLab/latent/blob/main/DESKTOP.md#mac)　·　[Install on Windows](https://github.com/OpenLatentLab/latent/blob/main/DESKTOP.md#windows)　·　[Releases](https://github.com/OpenLatentLab/latent/releases)　·　[Docs](https://openlatent.net/app/#docs)
+[**Open LATΞNT**](https://openlatent.net/app/)　·　[Install on Mac](https://github.com/OpenLatentLab/latent/blob/main/DESKTOP.md#mac)　·　[Install on Windows](https://github.com/OpenLatentLab/latent/blob/main/DESKTOP.md#windows)　·　[Downloads](https://openlatent.net/app/#downloads)　·　[Docs](https://openlatent.net/app/#docs)
 
 ## LATΞNT LABS editions
 
